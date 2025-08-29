@@ -1,0 +1,78 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff; /* Fondo blanco*/
+    color: rgb(0, 0, 0); /* Texto negro */
+    padding-bottom: 60px; /* espacio para el footer */
+}
+
+/* Título principal */
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: 28px;   /* más grande que 10px de la parte 1 */
+    text-align: center;
+    margin: 20px 0;
+    
+}
+
+
+/* Menú */
+nav {
+    background-color: #2476ce; /* Azul oscurito */
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+/* Extracto centrado */
+section {
+    text-align: center;
+    margin: 2px auto;
+    max-width: 600px;
+    padding: 10px;
+}
+
+/* Fecha y equipo */
+footer {
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    text-align: center;
+    padding: 0px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+/*  Responsividad */
+@media (max-width: 600px) {  /* Celular */
+    nav {
+        font-size: 14px;
+    }
+    section {
+        padding: 10px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {  /* Tablet */
+    nav {
+        font-size: 16px;
+    }
+    section {
+        max-width: 80%;
+    }
+}
+
+@media (min-width: 901px) {  /* Escritorio */
+    nav {
+        font-size: 18px;
+    }
+}
